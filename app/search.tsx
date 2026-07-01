@@ -1,7 +1,7 @@
 
 'use client';
 import React, { useState,useEffect } from 'react';
-import { fetchData } from '../../../jpop_search/jpop_search-frontend/app/logics/searchlogic';
+import { fetchData } from './logics/searchlogic';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 
